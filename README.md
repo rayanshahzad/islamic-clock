@@ -85,7 +85,7 @@ GitHub Pages deploys within ~60 seconds. The Pi picks up changes on next reload 
 |-----|---------|-------------|
 | [Aladhan](https://aladhan.com) | Prayer times + Hijri date | No |
 | [Open-Meteo](https://open-meteo.com) | Weather | No |
-| [AllOrigins](https://allorigins.win) | CORS proxy for Aladhan | No |
+| [AllOrigins](https://allorigins.win) | Fallback proxy if Aladhan is unreachable | No |
 
 ---
 
